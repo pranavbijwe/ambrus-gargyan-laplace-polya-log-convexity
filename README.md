@@ -2,7 +2,7 @@
 
 **Complete Proof of the Ambrus–Gárgyán Conjecture** (Section 4 of G. Ambrus and B. Gárgyán, *Estimates on the decay of the Laplace–Pólya integral*, *Bull. London Math. Soc.*, `DOI: 10.1112/blms.70157`, [`arXiv:2412.12835v3`](https://arxiv.org/abs/2412.12835v3)).
 
-**Status:** `COMPLETE_PROOF` — the conjecture is **TRUE**; strict log-convexity holds for every $`p\ge 3`$. The Section 4 statement is **100% OPEN in the literature with zero prior collisions** across an 8-channel anti-collision audit (arXiv, Crossref, OpenAlex, DataCite/Zenodo, Zenodo records, `hexagonmath.org`, `the-omega-institute.github.io`, GitHub/Web/MathOverflow). In particular, Zixuan He's Zenodo preprint `10.5281/zenodo.24701305` proves a bound for Section 1.2 Eq. (1.19) on $`J_n(2)/J_n(0)`$ and does **not** address the Section 4 log-convexity conjecture.
+**Status:** Independent verified proof and standalone Lean 4 formalization (`f(2p-2)f(2p+2) > f(2p)^2` for every $`p\ge 3`$). **Priority note (December 26, 2026):** Although no published proof existed at the time of release, Prof. Gergely Ambrus kindly informed us on December 26, 2026 that the authors had already received this proof from several sources. Accordingly, this repository makes no claim of priority and is preserved strictly as an independent self-contained formalization and computational verification.
 
 ---
 
